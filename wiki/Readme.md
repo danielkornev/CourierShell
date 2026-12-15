@@ -1,0 +1,2 @@
+# Welcome to Courier Shell
+Courier Shell was designed to emulate original Microsoft Courier prototype UX from the publicly available materials adapted to run on Microsoft Surface Duo operated by Windows 10.
